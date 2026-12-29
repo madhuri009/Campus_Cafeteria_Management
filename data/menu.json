@@ -1,0 +1,86 @@
+[
+  {
+    "item_id": "ITM001",
+    "item": "Idli Sambar",
+    "category": "Meals",
+    "standard_price": 45,
+    "is_vegetarian": true
+  },
+  {
+    "item_id": "ITM002",
+    "item": "Masala Dosa",
+    "category": "Meals",
+    "standard_price": 75,
+    "is_vegetarian": true
+  },
+  {
+    "item_id": "ITM003",
+    "item": "Veg Pulao",
+    "category": "Meals",
+    "standard_price": 90,
+    "is_vegetarian": true
+  },
+  {
+    "item_id": "ITM004",
+    "item": "Paneer Wrap",
+    "category": "Meals",
+    "standard_price": 110,
+    "is_vegetarian": true
+  },
+  {
+    "item_id": "ITM005",
+    "item": "Egg Fried Rice",
+    "category": "Meals",
+    "standard_price": 120,
+    "is_vegetarian": false
+  },
+  {
+    "item_id": "ITM006",
+    "item": "Samosa",
+    "category": "Snacks",
+    "standard_price": 25,
+    "is_vegetarian": true
+  },
+  {
+    "item_id": "ITM007",
+    "item": "Veg Puff",
+    "category": "Snacks",
+    "standard_price": 30,
+    "is_vegetarian": true
+  },
+  {
+    "item_id": "ITM008",
+    "item": "Cookies",
+    "category": "Snacks",
+    "standard_price": 20,
+    "is_vegetarian": true
+  },
+  {
+    "item_id": "ITM009",
+    "item": "Fruit Bowl",
+    "category": "Snacks",
+    "standard_price": 55,
+    "is_vegetarian": true
+  },
+  {
+    "item_id": "ITM010",
+    "item": "Tea",
+    "category": "Beverages",
+    "standard_price": 15,
+    "is_vegetarian": true
+  },
+  {
+    "item_id": "ITM011",
+    "item": "Coffee",
+    "category": "Beverages",
+    "standard_price": 25,
+    "is_vegetarian": true
+  },
+  {
+    "item_id": "ITM012",
+    "item": "Lime Soda",
+    "category": "Beverages",
+    "standard_price": 35,
+    "is_vegetarian": true
+  }
+]

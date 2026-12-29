@@ -1,0 +1,14 @@
+Campus Pulse findings
+=====================
+
+Observations:
+- Idli Sambar sold the most: 39 units across accepted transactions.
+- Breakfast had the highest demand with 101 units sold.
+- 2026-10-22 had the highest daily sales (22 units); 2026-10-13 had the most unsold units (22).
+
+Recommendations:
+- Prepare more Idli Sambar during Breakfast; it led overall item demand with 39 units, including 15 in that slot.
+- Review the preparation level for Paneer Wrap; it had the lowest positive sales (11 units) and 14 unsold units.
+
+Data quality: 97 of 100 sales rows accepted; 39 of 40 feedback rows accepted. See rejected_records.csv for reasons.
+Limitation: this is a small synthetic sample; the rating/wait association is descriptive and is not evidence of causation.

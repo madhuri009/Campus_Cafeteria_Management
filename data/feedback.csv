@@ -1,0 +1,41 @@
+feedback_id,order_date,item,rating,wait_minutes,comment
+FB001,2026-10-05,Tea,1,5,Fresh and tasty
+FB002,2026-10-05,Paneer Wrap,1,10,Good value
+FB003,2026-10-06,Masala Dosa,3,21,Served quickly
+FB004,2026-10-06,Masala Dosa,2,5,Enjoyed it
+FB005,2026-10-07,Lime Soda,2,10,Enjoyed it
+FB006,2026-10-07,Lime Soda,2,7,Longer wait than expected
+FB007,2026-10-08,Samosa,1,11,Nice flavour
+FB008,2026-10-08,Coffee,1,22,Longer wait than expected
+FB009,2026-10-09,Veg Puff,1,10,Good value
+FB010,2026-10-09,Masala Dosa,2,15,Enjoyed it
+FB011,2026-10-10,Fruit Bowl,4,20,Enjoyed it
+FB012,2026-10-10,Masala Dosa,5,19,Good value
+FB013,2026-10-11,Cookies,1,8,Served quickly
+FB014,2026-10-11,Samosa,4,3,Nice flavour
+FB015,2026-10-12,Paneer Wrap,7,5,Fresh and tasty
+FB016,2026-10-12,Veg Pulao,2,11,Fresh and tasty
+FB017,2026-10-13,Paneer Wrap,1,7,Could be warmer
+FB018,2026-10-13,Egg Fried Rice,1,21,Nice flavour
+FB019,2026-10-14,Paneer Wrap,3,8,Longer wait than expected
+FB020,2026-10-14,Masala Dosa,4,17,Good value
+FB021,2026-10-15,Veg Pulao,3,4,Served quickly
+FB022,2026-10-15,Samosa,1,3,Enjoyed it
+FB023,2026-10-16,Egg Fried Rice,3,2,Portion was small
+FB024,2026-10-16,Tea,1,2,Served quickly
+FB025,2026-10-17,Lime Soda,1,9,Longer wait than expected
+FB026,2026-10-17,Paneer Wrap,2,13,Longer wait than expected
+FB027,2026-10-18,Samosa,3,13,Fresh and tasty
+FB028,2026-10-18,Egg Fried Rice,5,5,Could be warmer
+FB029,2026-10-19,Idli Sambar,4,19,Enjoyed it
+FB030,2026-10-19,Lime Soda,2,9,Could be warmer
+FB031,2026-10-20,Veg Puff,4,16,Could be warmer
+FB032,11/02/2026,Cookies,5,10,Served quickly
+FB033,2026-10-21,Tea,2,21,Enjoyed it
+FB034,2026-10-21,Cookies,1,19,Nice flavour
+FB035,2026-10-22,Egg Fried Rice,2,12,Portion was small
+FB036,2026-10-22,Cookies,5,11,Portion was small
+FB037,2026-10-23,Fruit Bowl,4,8,Enjoyed it
+FB038,2026-10-23,Coffee,5,17,Enjoyed it
+FB039,2026-10-24,Cookies,2,20,Could be warmer
+FB040,2026-10-24,Lime Soda,2,14,Served quickly

@@ -1,0 +1,667 @@
+{
+  "run_status": "success",
+  "started_at": "2026-12-29T11:14:31.130824+05:30",
+  "input_profile": {
+    "sales": {
+      "rows": 100,
+      "columns": [
+        "transaction_id",
+        "order_date",
+        "order_time",
+        "item",
+        "category",
+        "quantity",
+        "unit_price",
+        "sold_quantity",
+        "prepared_quantity",
+        "time_slot"
+      ],
+      "raw_types": {
+        "transaction_id": "str",
+        "order_date": "str",
+        "order_time": "str",
+        "item": "str",
+        "category": "str",
+        "quantity": "str",
+        "unit_price": "str",
+        "sold_quantity": "str",
+        "prepared_quantity": "str",
+        "time_slot": "str"
+      }
+    },
+    "feedback": {
+      "rows": 40,
+      "columns": [
+        "feedback_id",
+        "order_date",
+        "item",
+        "rating",
+        "wait_minutes",
+        "comment"
+      ],
+      "raw_types": {
+        "feedback_id": "str",
+        "order_date": "str",
+        "item": "str",
+        "rating": "str",
+        "wait_minutes": "str",
+        "comment": "str"
+      }
+    },
+    "menu": {
+      "items": 12,
+      "categories": [
+        "Beverages",
+        "Meals",
+        "Snacks"
+      ]
+    }
+  },
+  "data_quality": {
+    "input_sales": 100,
+    "accepted_sales": 97,
+    "input_feedback": 40,
+    "accepted_feedback": 39,
+    "rejected_total": 4,
+    "rejected_sales": 3,
+    "rejected_feedback": 1
+  },
+  "database": {
+    "path": "C:\\campus_pulse\\output\\campus_pulse.db",
+    "sales_rows": 97,
+    "feedback_rows": 39,
+    "distinct_menu_items_sold": 12,
+    "units_sold": 280
+  },
+  "metrics": {
+    "definitions": {
+      "revenue": "sold_quantity * unit_price per accepted row",
+      "units_sold": "sum of sold_quantity",
+      "unsold_quantity": "prepared_quantity - sold_quantity per comparable accepted row"
+    },
+    "summary": {
+      "total_revenue_inr": 14630.0,
+      "total_units_sold": 280,
+      "accepted_transactions": 97,
+      "total_unsold_quantity": 242,
+      "best_selling_item": "Idli Sambar",
+      "best_selling_item_units": 39,
+      "slow_moving_item": "Paneer Wrap",
+      "slow_moving_item_units": 11,
+      "highest_demand_time_slot": "Breakfast",
+      "highest_demand_slot_units": 101,
+      "highest_sales_day": "2026-10-22",
+      "highest_sales_day_units": 22,
+      "most_unsold_day": "2026-10-13",
+      "most_unsold_day_quantity": 22,
+      "average_rating": 2.51,
+      "average_wait_minutes": 11.72,
+      "median_wait_minutes": 11.0,
+      "rating_wait_correlation": 0.118,
+      "rating_wait_correlation_note": "Pearson correlation is descriptive only; this small synthetic sample cannot establish causation."
+    },
+    "by_item": [
+      {
+        "item": "Idli Sambar",
+        "units_sold": 39,
+        "revenue": 1755.0,
+        "unsold_quantity": 36
+      },
+      {
+        "item": "Masala Dosa",
+        "units_sold": 32,
+        "revenue": 2400.0,
+        "unsold_quantity": 33
+      },
+      {
+        "item": "Cookies",
+        "units_sold": 28,
+        "revenue": 560.0,
+        "unsold_quantity": 18
+      },
+      {
+        "item": "Samosa",
+        "units_sold": 27,
+        "revenue": 675.0,
+        "unsold_quantity": 20
+      },
+      {
+        "item": "Egg Fried Rice",
+        "units_sold": 25,
+        "revenue": 3000.0,
+        "unsold_quantity": 18
+      },
+      {
+        "item": "Tea",
+        "units_sold": 25,
+        "revenue": 375.0,
+        "unsold_quantity": 24
+      },
+      {
+        "item": "Fruit Bowl",
+        "units_sold": 22,
+        "revenue": 1210.0,
+        "unsold_quantity": 28
+      },
+      {
+        "item": "Veg Pulao",
+        "units_sold": 22,
+        "revenue": 1980.0,
+        "unsold_quantity": 12
+      },
+      {
+        "item": "Coffee",
+        "units_sold": 19,
+        "revenue": 475.0,
+        "unsold_quantity": 10
+      },
+      {
+        "item": "Lime Soda",
+        "units_sold": 18,
+        "revenue": 630.0,
+        "unsold_quantity": 26
+      },
+      {
+        "item": "Veg Puff",
+        "units_sold": 12,
+        "revenue": 360.0,
+        "unsold_quantity": 3
+      },
+      {
+        "item": "Paneer Wrap",
+        "units_sold": 11,
+        "revenue": 1210.0,
+        "unsold_quantity": 14
+      }
+    ],
+    "by_category": [
+      {
+        "category": "Meals",
+        "units_sold": 129,
+        "revenue": 10345.0,
+        "unsold_quantity": 113
+      },
+      {
+        "category": "Snacks",
+        "units_sold": 89,
+        "revenue": 2805.0,
+        "unsold_quantity": 69
+      },
+      {
+        "category": "Beverages",
+        "units_sold": 62,
+        "revenue": 1480.0,
+        "unsold_quantity": 60
+      }
+    ],
+    "by_date": [
+      {
+        "order_date": "2026-10-05",
+        "units_sold": 10,
+        "revenue": 445.0,
+        "unsold_quantity": 4
+      },
+      {
+        "order_date": "2026-10-06",
+        "units_sold": 12,
+        "revenue": 675.0,
+        "unsold_quantity": 11
+      },
+      {
+        "order_date": "2026-10-07",
+        "units_sold": 13,
+        "revenue": 900.0,
+        "unsold_quantity": 11
+      },
+      {
+        "order_date": "2026-10-08",
+        "units_sold": 9,
+        "revenue": 805.0,
+        "unsold_quantity": 14
+      },
+      {
+        "order_date": "2026-10-09",
+        "units_sold": 13,
+        "revenue": 705.0,
+        "unsold_quantity": 12
+      },
+      {
+        "order_date": "2026-10-10",
+        "units_sold": 15,
+        "revenue": 645.0,
+        "unsold_quantity": 9
+      },
+      {
+        "order_date": "2026-10-11",
+        "units_sold": 18,
+        "revenue": 715.0,
+        "unsold_quantity": 9
+      },
+      {
+        "order_date": "2026-10-12",
+        "units_sold": 8,
+        "revenue": 410.0,
+        "unsold_quantity": 9
+      },
+      {
+        "order_date": "2026-10-13",
+        "units_sold": 18,
+        "revenue": 560.0,
+        "unsold_quantity": 22
+      },
+      {
+        "order_date": "2026-10-14",
+        "units_sold": 7,
+        "revenue": 340.0,
+        "unsold_quantity": 18
+      },
+      {
+        "order_date": "2026-10-15",
+        "units_sold": 15,
+        "revenue": 600.0,
+        "unsold_quantity": 4
+      },
+      {
+        "order_date": "2026-10-16",
+        "units_sold": 20,
+        "revenue": 1205.0,
+        "unsold_quantity": 16
+      },
+      {
+        "order_date": "2026-10-17",
+        "units_sold": 11,
+        "revenue": 775.0,
+        "unsold_quantity": 12
+      },
+      {
+        "order_date": "2026-10-18",
+        "units_sold": 14,
+        "revenue": 790.0,
+        "unsold_quantity": 19
+      },
+      {
+        "order_date": "2026-10-19",
+        "units_sold": 16,
+        "revenue": 905.0,
+        "unsold_quantity": 8
+      },
+      {
+        "order_date": "2026-10-20",
+        "units_sold": 21,
+        "revenue": 1425.0,
+        "unsold_quantity": 7
+      },
+      {
+        "order_date": "2026-10-21",
+        "units_sold": 12,
+        "revenue": 395.0,
+        "unsold_quantity": 11
+      },
+      {
+        "order_date": "2026-10-22",
+        "units_sold": 22,
+        "revenue": 1415.0,
+        "unsold_quantity": 22
+      },
+      {
+        "order_date": "2026-10-23",
+        "units_sold": 12,
+        "revenue": 365.0,
+        "unsold_quantity": 13
+      },
+      {
+        "order_date": "2026-10-24",
+        "units_sold": 14,
+        "revenue": 555.0,
+        "unsold_quantity": 11
+      }
+    ],
+    "by_time_slot": [
+      {
+        "time_slot": "Breakfast",
+        "units_sold": 101,
+        "revenue": 5535.0
+      },
+      {
+        "time_slot": "Evening",
+        "units_sold": 93,
+        "revenue": 4425.0
+      },
+      {
+        "time_slot": "Lunch",
+        "units_sold": 86,
+        "revenue": 4670.0
+      }
+    ],
+    "item_by_time_slot": [
+      {
+        "item": "Coffee",
+        "time_slot": "Breakfast",
+        "units_sold": 7
+      },
+      {
+        "item": "Coffee",
+        "time_slot": "Evening",
+        "units_sold": 10
+      },
+      {
+        "item": "Coffee",
+        "time_slot": "Lunch",
+        "units_sold": 2
+      },
+      {
+        "item": "Cookies",
+        "time_slot": "Breakfast",
+        "units_sold": 8
+      },
+      {
+        "item": "Cookies",
+        "time_slot": "Evening",
+        "units_sold": 17
+      },
+      {
+        "item": "Cookies",
+        "time_slot": "Lunch",
+        "units_sold": 3
+      },
+      {
+        "item": "Egg Fried Rice",
+        "time_slot": "Breakfast",
+        "units_sold": 5
+      },
+      {
+        "item": "Egg Fried Rice",
+        "time_slot": "Evening",
+        "units_sold": 5
+      },
+      {
+        "item": "Egg Fried Rice",
+        "time_slot": "Lunch",
+        "units_sold": 15
+      },
+      {
+        "item": "Fruit Bowl",
+        "time_slot": "Breakfast",
+        "units_sold": 13
+      },
+      {
+        "item": "Fruit Bowl",
+        "time_slot": "Evening",
+        "units_sold": 3
+      },
+      {
+        "item": "Fruit Bowl",
+        "time_slot": "Lunch",
+        "units_sold": 6
+      },
+      {
+        "item": "Idli Sambar",
+        "time_slot": "Breakfast",
+        "units_sold": 15
+      },
+      {
+        "item": "Idli Sambar",
+        "time_slot": "Evening",
+        "units_sold": 9
+      },
+      {
+        "item": "Idli Sambar",
+        "time_slot": "Lunch",
+        "units_sold": 15
+      },
+      {
+        "item": "Lime Soda",
+        "time_slot": "Evening",
+        "units_sold": 13
+      },
+      {
+        "item": "Lime Soda",
+        "time_slot": "Lunch",
+        "units_sold": 5
+      },
+      {
+        "item": "Masala Dosa",
+        "time_slot": "Breakfast",
+        "units_sold": 20
+      },
+      {
+        "item": "Masala Dosa",
+        "time_slot": "Evening",
+        "units_sold": 7
+      },
+      {
+        "item": "Masala Dosa",
+        "time_slot": "Lunch",
+        "units_sold": 5
+      },
+      {
+        "item": "Paneer Wrap",
+        "time_slot": "Breakfast",
+        "units_sold": 6
+      },
+      {
+        "item": "Paneer Wrap",
+        "time_slot": "Evening",
+        "units_sold": 4
+      },
+      {
+        "item": "Paneer Wrap",
+        "time_slot": "Lunch",
+        "units_sold": 1
+      },
+      {
+        "item": "Samosa",
+        "time_slot": "Breakfast",
+        "units_sold": 9
+      },
+      {
+        "item": "Samosa",
+        "time_slot": "Evening",
+        "units_sold": 3
+      },
+      {
+        "item": "Samosa",
+        "time_slot": "Lunch",
+        "units_sold": 15
+      },
+      {
+        "item": "Tea",
+        "time_slot": "Breakfast",
+        "units_sold": 9
+      },
+      {
+        "item": "Tea",
+        "time_slot": "Evening",
+        "units_sold": 6
+      },
+      {
+        "item": "Tea",
+        "time_slot": "Lunch",
+        "units_sold": 10
+      },
+      {
+        "item": "Veg Puff",
+        "time_slot": "Breakfast",
+        "units_sold": 2
+      },
+      {
+        "item": "Veg Puff",
+        "time_slot": "Evening",
+        "units_sold": 6
+      },
+      {
+        "item": "Veg Puff",
+        "time_slot": "Lunch",
+        "units_sold": 4
+      },
+      {
+        "item": "Veg Pulao",
+        "time_slot": "Breakfast",
+        "units_sold": 7
+      },
+      {
+        "item": "Veg Pulao",
+        "time_slot": "Evening",
+        "units_sold": 10
+      },
+      {
+        "item": "Veg Pulao",
+        "time_slot": "Lunch",
+        "units_sold": 5
+      }
+    ],
+    "top_five_items": [
+      {
+        "item": "Idli Sambar",
+        "units_sold": 39,
+        "revenue": 1755.0,
+        "unsold_quantity": 36
+      },
+      {
+        "item": "Masala Dosa",
+        "units_sold": 32,
+        "revenue": 2400.0,
+        "unsold_quantity": 33
+      },
+      {
+        "item": "Cookies",
+        "units_sold": 28,
+        "revenue": 560.0,
+        "unsold_quantity": 18
+      },
+      {
+        "item": "Samosa",
+        "units_sold": 27,
+        "revenue": 675.0,
+        "unsold_quantity": 20
+      },
+      {
+        "item": "Egg Fried Rice",
+        "units_sold": 25,
+        "revenue": 3000.0,
+        "unsold_quantity": 18
+      }
+    ],
+    "bottom_five_items": [
+      {
+        "item": "Paneer Wrap",
+        "units_sold": 11,
+        "revenue": 1210.0,
+        "unsold_quantity": 14
+      },
+      {
+        "item": "Veg Puff",
+        "units_sold": 12,
+        "revenue": 360.0,
+        "unsold_quantity": 3
+      },
+      {
+        "item": "Lime Soda",
+        "units_sold": 18,
+        "revenue": 630.0,
+        "unsold_quantity": 26
+      },
+      {
+        "item": "Coffee",
+        "units_sold": 19,
+        "revenue": 475.0,
+        "unsold_quantity": 10
+      },
+      {
+        "item": "Fruit Bowl",
+        "units_sold": 22,
+        "revenue": 1210.0,
+        "unsold_quantity": 28
+      }
+    ],
+    "feedback_by_item": [
+      {
+        "item": "Coffee",
+        "average_rating": 3.0,
+        "average_wait_minutes": 19.5,
+        "feedback_count": 2
+      },
+      {
+        "item": "Cookies",
+        "average_rating": 2.8,
+        "average_wait_minutes": 13.6,
+        "feedback_count": 5
+      },
+      {
+        "item": "Egg Fried Rice",
+        "average_rating": 2.75,
+        "average_wait_minutes": 10.0,
+        "feedback_count": 4
+      },
+      {
+        "item": "Fruit Bowl",
+        "average_rating": 4.0,
+        "average_wait_minutes": 14.0,
+        "feedback_count": 2
+      },
+      {
+        "item": "Idli Sambar",
+        "average_rating": 4.0,
+        "average_wait_minutes": 19.0,
+        "feedback_count": 1
+      },
+      {
+        "item": "Lime Soda",
+        "average_rating": 1.8,
+        "average_wait_minutes": 9.8,
+        "feedback_count": 5
+      },
+      {
+        "item": "Masala Dosa",
+        "average_rating": 3.2,
+        "average_wait_minutes": 15.4,
+        "feedback_count": 5
+      },
+      {
+        "item": "Paneer Wrap",
+        "average_rating": 1.75,
+        "average_wait_minutes": 9.5,
+        "feedback_count": 4
+      },
+      {
+        "item": "Samosa",
+        "average_rating": 2.25,
+        "average_wait_minutes": 7.5,
+        "feedback_count": 4
+      },
+      {
+        "item": "Tea",
+        "average_rating": 1.3333333333333333,
+        "average_wait_minutes": 9.333333333333334,
+        "feedback_count": 3
+      },
+      {
+        "item": "Veg Puff",
+        "average_rating": 2.5,
+        "average_wait_minutes": 13.0,
+        "feedback_count": 2
+      },
+      {
+        "item": "Veg Pulao",
+        "average_rating": 2.5,
+        "average_wait_minutes": 7.5,
+        "feedback_count": 2
+      }
+    ],
+    "observations": [
+      "Idli Sambar sold the most: 39 units across accepted transactions.",
+      "Breakfast had the highest demand with 101 units sold.",
+      "2026-10-22 had the highest daily sales (22 units); 2026-10-13 had the most unsold units (22)."
+    ],
+    "recommendations": [
+      "Prepare more Idli Sambar during Breakfast; it led overall item demand with 39 units, including 15 in that slot.",
+      "Review the preparation level for Paneer Wrap; it had the lowest positive sales (11 units) and 14 unsold units."
+    ]
+  },
+  "charts": [
+    "C:\\campus_pulse\\output\\charts\\top_five_items.png",
+    "C:\\campus_pulse\\output\\charts\\daily_revenue.png",
+    "C:\\campus_pulse\\output\\charts\\category_revenue.png",
+    "C:\\campus_pulse\\output\\charts\\wait_time_vs_rating.png"
+  ]
+}

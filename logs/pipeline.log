@@ -1,0 +1,22 @@
+2026-12-29 11:08:56,200 INFO campus_pulse: Pipeline started; inputs=C:\campus_pulse\data output=C:\campus_pulse\output
+2026-12-29 11:08:56,253 INFO file_loader: Loaded sales=100 feedback=40 menu_items=12
+2026-12-29 11:08:56,332 INFO cleaning: Validation accepted sales=97 feedback=39; rejected=4
+2026-12-29 11:08:56,970 INFO matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-29 11:08:56,976 INFO matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-29 11:08:57,528 INFO campus_pulse: Database loaded: {'sales_rows': 97, 'feedback_rows': 39, 'distinct_menu_items_sold': 12, 'units_sold': 280}
+2026-12-29 11:08:57,529 INFO campus_pulse: Pipeline completed successfully
+2026-12-29 11:09:46,163 INFO campus_pulse: Pipeline started; inputs=C:\campus_pulse\data output=C:\campus_pulse\output
+2026-12-29 11:09:46,182 INFO file_loader: Loaded sales=100 feedback=40 menu_items=12
+2026-12-29 11:09:46,245 INFO cleaning: Validation accepted sales=97 feedback=39; rejected=4
+2026-12-29 11:09:47,201 INFO campus_pulse: Database loaded: {'sales_rows': 97, 'feedback_rows': 39, 'distinct_menu_items_sold': 12, 'units_sold': 280}
+2026-12-29 11:09:47,201 INFO campus_pulse: Pipeline completed successfully
+2026-12-29 11:12:59,915 INFO campus_pulse: Pipeline started; inputs=C:\campus_pulse\data output=C:\campus_pulse\output
+2026-12-29 11:12:59,924 INFO file_loader: Loaded sales=100 feedback=40 menu_items=12
+2026-12-29 11:12:59,983 INFO cleaning: Validation accepted sales=97 feedback=39; rejected=4
+2026-12-29 11:13:00,919 INFO campus_pulse: Database loaded: {'sales_rows': 97, 'feedback_rows': 39, 'distinct_menu_items_sold': 12, 'units_sold': 280}
+2026-12-29 11:13:00,919 INFO campus_pulse: Pipeline completed successfully
+2026-12-29 11:14:31,131 INFO campus_pulse: Pipeline started; inputs=C:\campus_pulse\data output=C:\campus_pulse\output
+2026-12-29 11:14:31,152 INFO file_loader: Loaded sales=100 feedback=40 menu_items=12
+2026-12-29 11:14:31,215 INFO cleaning: Validation accepted sales=97 feedback=39; rejected=4
+2026-12-29 11:14:32,630 INFO campus_pulse: Database loaded: {'sales_rows': 97, 'feedback_rows': 39, 'distinct_menu_items_sold': 12, 'units_sold': 280}
+2026-12-29 11:14:32,630 INFO campus_pulse: Pipeline completed successfully

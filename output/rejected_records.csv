@@ -1,0 +1,5 @@
+record_type,source_id,reason,raw_record
+sales,TX0008,duplicate transaction_id; first source row retained,"{'transaction_id': 'TX0008', 'order_date': '2026-10-06', 'order_time': '17:00', 'item': 'Fruit Bowl', 'category': 'Snacks', 'quantity': '4', 'unit_price': '55', 'sold_quantity': '4', 'prepared_quantity': '6', 'time_slot': 'Evening'}"
+sales,TX0020,missing item name; missing or invalid category,"{'transaction_id': 'TX0020', 'order_date': '2026-10-08', 'order_time': '12:00', 'item': '', 'category': '', 'quantity': '2', 'unit_price': '45', 'sold_quantity': '2', 'prepared_quantity': '7', 'time_slot': 'Lunch'}"
+sales,TX0029,quantity must be non-negative; sold_quantity must be non-negative,"{'transaction_id': 'TX0029', 'order_date': '2026-10-10', 'order_time': '12:30', 'item': 'Fruit Bowl', 'category': 'Snacks', 'quantity': '-2', 'unit_price': '55', 'sold_quantity': '-2', 'prepared_quantity': '4', 'time_slot': 'Lunch'}"
+feedback,FB015,rating must be in the inclusive range 1-5,"{'feedback_id': 'FB015', 'order_date': '2026-10-12', 'item': 'Paneer Wrap', 'rating': '7', 'wait_minutes': '5', 'comment': 'Fresh and tasty'}"
